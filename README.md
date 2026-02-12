@@ -13,4 +13,10 @@ Fully responsive design
 
 ## How to Run
 Open `task.html` in browser or use Live Server in VS Code.
+
 make sure that the `image` and `link.css` in same folder
+
+
+## Project Preview
+
+![Landing Page Screenshot](OUTPUT.png)
